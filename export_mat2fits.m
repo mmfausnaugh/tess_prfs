@@ -90,7 +90,7 @@ function export_mat2fits()
         fits.writeKey(f_handle,'ORIGIN','MIT','organization that generated this file');
         fits.writeKey(f_handle,'DATE',date(),'date that this file was generated');
         fits.writeKey(f_handle,'DATATYPE','Uncertainties','PRF or Uncertainties');
-fits.writeKey(f_handle,'TELESCOP','TESS');
+        fits.writeKey(f_handle,'TELESCOP','TESS');
         fits.writeKey(f_handle,'CAM',ii);
         fits.writeKey(f_handle,'CCD',jj);
         fits.writeKey(f_handle,'CCD_RREF',ccd_row,'CCD row coordinate reference of center PRF pixel');
