@@ -1,0 +1,47 @@
+This repositiory contains high level TESS pixel response function
+(PRF) models and data products.
+
+The models were produced by SPOC, based on micro-dithered data taken
+during PRF commissioing exercises.  See the IH for details on the data
+collection.  These data were collected in 2018 July, and represent the
+TESS pointing performance for science data taken between sectors 1--3.
+
+Files with PRF data are provided in .mat (properietery MATLAB) format.
+One file per TESS CCD exits.  The fundamental description of the PRF
+is a two dimensional surface defined by the coefficients of a high
+order polynomial.  The coefficients are stored hierarchically.  Each
+file contains PRF models defined at gridpoints on the CCD spaced by
+~2.4 degrees.  At each grid point, there is a different polynomial
+surface for 121 sub-pixel locations.  Bilinear interpolation is used to 
+evaluated the PRF surfaces at sub-interval locations.
+
+Super-sampled images of the PRF at each 5x5 CCD gridpoint were also
+created from the PRF model and exported as .mat files by the SPOC.
+Each CCD has an directory which contains the image .mat file.  The POC
+converted these data into .fits files for wider use by the community.
+For each CCD gridpoint there is an associated .fits file.  The
+reference row/column of the grid points are provided in the image file
+name and image headers.  These define the center of the PRF image in
+the TESS CCD coordinate system (see below).  The images have 9 samples
+per physical TESS CCD pixel.  The 'PHYSICAL' WCS solutions can be used
+to translate from the PRF image coordinates to the locations on the
+TESS CCDs.  Each .fits file contains two extensions---the primary
+header contains the PRF image data itself, and the 2nd extension
+contains the uncertainties.
+
+The TESS CCD detector coordinates are defined so that row,col = 1,1 is
+the center of the lower left CCD (as aligned with TESS data products
+on MAST).  Note that the PRF locations do not always map to "real"
+TESS pixels---in the adopted coordinate system, there may be negative
+TESS pixels, or pixels larger than the total number in the CCD
+detectors.  This is ismply a standard of the coordinate system---the
+point-spread function in the focal plane matches the PRFs at these
+locations to reasonable accuracy--there is just no liv epixel at these
+locations.  Bilinear interpolation between the grid points is the
+preferred way to evaluate the PRF at arbitrary locations on the
+detector.  Errors are less than about 1\% for this method.
+
+
+This repository also includes the original scripts that convert the
+.mat data to .fits files (export_mat2fits.m).
+
