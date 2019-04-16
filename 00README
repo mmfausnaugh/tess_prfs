@@ -24,7 +24,7 @@ row/column of the grid points are provided in the image file names and
 .fits headers.  These reference locations define the center of the PRF
 image in the TESS CCD coordinate system.  The images have 9x9
 intra-pixel samples per physical TESS CCD pixel, and span 13x13
-physical TESS pixels.  The 'PHYSICAL' WCS solutions can be used to
+physical TESS CCD pixels.  The 'PHYSICAL' WCS solutions can be used to
 convert the PRF image coordinates to the corresponding locations on
 the TESS CCDs.  Each .fits file contains two extensions---the primary
 header contains the PRF image data itself, and the 2nd extension
