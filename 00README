@@ -1,5 +1,7 @@
-This repository contains TESS pixel response function (PRF) models
-and data products.
+This repository contains TESS pixel response function (PRF) models and
+data products.  The models are updated based on the improved pointing
+performance starting in Sector 4, and are strictly valid only for
+Sector 4 data and beyond.
 
 The models were fit by SPOC to micro-dithered data taken during PRF
 commissioning exercises.  See the IH for details on the data
@@ -29,6 +31,10 @@ convert the PRF image coordinates to the corresponding locations on
 the TESS CCDs.  Each .fits file contains two extensions---the primary
 header contains the PRF image data itself, and the 2nd extension
 contains the uncertainties.
+
+A keword 'VERSION' was added to the fits files with value 'UPDATED' in
+order to distinguish these PRF models from the old PRF models
+constructed for Sectors 1--3.
 
 The TESS CCD coordinate systems are defined so that row,col = 1,1 is
 the center of the lower left pixel of each CCD.  Note that the PRF
