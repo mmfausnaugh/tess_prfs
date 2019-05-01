@@ -64,7 +64,7 @@ function export_mat2fits()
         fits.writeKey(f_handle,'DATE',date(),'date that this file was generated');
         fits.writeKey(f_handle,'DATATYPE','PRF','PRF or Uncertainties');
         fits.writeKey(f_handle,'TELESCOP','TESS');
-        fits.writeKey(f_handle,'VERSION','UPDATED','PRF is valid from Sector 4 and beyond');
+        fits.writeKey(f_handle,'VERSION','UPDATED_2.0','PRF is valid from Sector 4 and beyond');
         fits.writeKey(f_handle,'CAM',ii);
         fits.writeKey(f_handle,'CCD',jj);
         fits.writeKey(f_handle,'CCD_RREF',ccd_row,'CCD row coordinate reference of center PRF pixel');
