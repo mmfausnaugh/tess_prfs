@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+
+#ordered by increasing col, increasing row, 
+#these should map to psf_file[0-->15].fits
+
+dirstem="/pcds/users/faus/image_sub/pipeline/prf"
+for cam in 1 2 3 4; do
+    for ccd in 1 2 3 4; do
+	cd cam${cam}_ccd${ccd}
+	duse="${dirstem}/cam${cam}_ccd${ccd}"
+	ln -s ${duse}/tess-prf-phot-?-?-row0256-col0256.fits psf_file0.fits
+	ln -s ${duse}/tess-prf-phot-?-?-row0256-col0768.fits psf_file1.fits
+	ln -s ${duse}/tess-prf-phot-?-?-row0256-col1280.fits psf_file2.fits
+	ln -s ${duse}/tess-prf-phot-?-?-row0256-col1792.fits psf_file3.fits
+	ln -s ${duse}/tess-prf-phot-?-?-row0768-col0256.fits psf_file4.fits
+	ln -s ${duse}/tess-prf-phot-?-?-row0768-col0768.fits psf_file5.fits
+	ln -s ${duse}/tess-prf-phot-?-?-row0768-col1280.fits psf_file6.fits
+	ln -s ${duse}/tess-prf-phot-?-?-row0768-col1792.fits psf_file7.fits
+	ln -s ${duse}/tess-prf-phot-?-?-row1280-col0256.fits psf_file8.fits
+	ln -s ${duse}/tess-prf-phot-?-?-row1280-col0768.fits psf_file9.fits
+	ln -s ${duse}/tess-prf-phot-?-?-row1280-col1280.fits psf_file10.fits
+	ln -s ${duse}/tess-prf-phot-?-?-row1280-col1792.fits psf_file11.fits
+	ln -s ${duse}/tess-prf-phot-?-?-row1792-col0256.fits psf_file12.fits
+	ln -s ${duse}/tess-prf-phot-?-?-row1792-col0768.fits psf_file13.fits
+	ln -s ${duse}/tess-prf-phot-?-?-row1792-col1280.fits psf_file14.fits
+	ln -s ${duse}/tess-prf-phot-?-?-row1792-col1792.fits psf_file15.fits
+	cp /pcds/users/faus/image_sub/pipeline/prf/psf_table .
+	cd ..
+    done
+done

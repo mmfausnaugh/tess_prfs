@@ -1,0 +1,16 @@
+psf_file0.fits    16    16   542   527     0     0
+psf_file1.fits   542    16  1068   527   526     0
+psf_file2.fits  1068    16  1594   527  1052     0
+psf_file3.fits  1594    16  2120   527  1578     0
+psf_file4.fits    16   527   542  1038     0   511
+psf_file5.fits   542   527  1068  1038   526   511
+psf_file6.fits  1068   527  1594  1038  1052   511
+psf_file7.fits  1594   527  2120  1038  1578   511
+psf_file8.fits    16  1038   542  1549     0  1022
+psf_file9.fits   542  1038  1068  1549   526  1022
+psf_file10.fits  1068  1038  1594  1549  1052  1022
+psf_file11.fits  1594  1038  2120  1549  1578  1022
+psf_file12.fits    16  1549   542  2060     0  1533
+psf_file13.fits   542  1549  1068  2060   526  1533
+psf_file14.fits  1068  1549  1594  2060  1052  1533
+psf_file15.fits  1594  1549  2120  2060  1578  1533
