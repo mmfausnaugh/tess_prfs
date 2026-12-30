@@ -3,7 +3,7 @@
 #ordered by increasing col, increasing row, 
 #these should map to psf_file[0-->15].fits
 
-dirstem="/pcds/users/faus/image_sub/pipeline/prf"
+dirstem="/pdo/users/faus/image_sub/pipeline/prf"
 for cam in 1 2 3 4; do
     for ccd in 1 2 3 4; do
 	cd cam${cam}_ccd${ccd}
@@ -24,7 +24,7 @@ for cam in 1 2 3 4; do
 	ln -s ${duse}/smooth_tess-prf-phot-?-?-row1792-col0768.fits psf_file13.fits
 	ln -s ${duse}/smooth_tess-prf-phot-?-?-row1792-col1280.fits psf_file14.fits
 	ln -s ${duse}/smooth_tess-prf-phot-?-?-row1792-col1792.fits psf_file15.fits
-	cp /pcds/users/faus/image_sub/pipeline/prf/psf_table .
+	cp /pdo/users/faus/image_sub/pipeline/prf/psf_table .
 	cd ..
     done
 done
